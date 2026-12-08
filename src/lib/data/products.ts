@@ -1725,6 +1725,27 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { aroma: "Crimson Berry Kiss", capacidad: "236 ml" }, stock: 1 }],
   },
+  {
+    id: "p117",
+    slug: "tanga-encaje-rosa",
+    name: "Tanga de Encaje Rosa",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "less",
+    description: "Tanga importada de encaje rosa y blanco, breteles finos.",
+    images: [
+      "/images/products/vs-tanga-encaje-rosa-frente.jpg",
+      "/images/products/vs-tanga-encaje-rosa-dorso.jpg",
+    ],
+    price: 46800,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [
+      { id: "v1", attributes: { talle: "S", color: "Rosa" }, stock: 1 },
+      { id: "v2", attributes: { talle: "M", color: "Rosa" }, stock: 1 },
+    ],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
