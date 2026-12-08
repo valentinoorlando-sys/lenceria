@@ -1808,6 +1808,26 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 }],
   },
+  {
+    id: "p121",
+    slug: "hilo-brillante-negro",
+    name: "Hilo Negro Brillante con Parche",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "less",
+    description:
+      "Braguita tipo hilo importada, negra cubierta en brillo tipo strass y parche con el logo Victoria's Secret en la cintura.",
+    images: [
+      "/images/products/vs-hilo-brillante-negro-frente.jpg",
+      "/images/products/vs-hilo-brillante-negro-dorso.jpg",
+      "/images/products/vs-hilo-brillante-negro-flat.jpg",
+    ],
+    price: 84860,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
