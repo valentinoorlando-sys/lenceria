@@ -1577,6 +1577,26 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "M", color: "Rosa" }, stock: 1 }],
   },
+  {
+    id: "p109",
+    slug: "pijama-corto-algodon-negro",
+    name: "Conjunto de Pijama Corto de Algodón Negro",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "pijamas",
+    description:
+      "Conjunto de pijama corto importado, 100% algodón, negro con logo VS en la remera y cintura con cordón en el short.",
+    images: [
+      "/images/products/vs-pijama-algodon-negro-frente.jpg",
+      "/images/products/vs-pijama-algodon-negro-dorso.webp",
+      "/images/products/vs-pijama-algodon-negro-flat.jpg",
+    ],
+    price: 194560,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
