@@ -14,7 +14,7 @@ export const siteConfig = {
     cuit: "27405049088",
     cvu: "0000003100067344455545",
     alias: "hola.fratelli.tienda",
-    discountPercent: 10,
+    discountPercent: 30,
   },
   shipping: {
     carrier: "Correo Argentino",
