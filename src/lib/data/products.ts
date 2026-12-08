@@ -739,7 +739,10 @@ export const products: Product[] = [
     stock: 1,
     tags: [],
     active: true,
-    variants: [{ id: "v1", attributes: { talle: "XL", color: "Nude" }, stock: 1 }],
+    variants: [
+      { id: "v1", attributes: { talle: "XL", color: "Nude" }, stock: 1 },
+      { id: "v2", attributes: { talle: "M", color: "Nude" }, stock: 1 },
+    ],
   },
   {
     id: "p58",
