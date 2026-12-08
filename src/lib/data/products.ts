@@ -1692,6 +1692,24 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { aroma: "Rich Vanilla Mystère", capacidad: "250 ml" }, stock: 1 }],
   },
+  {
+    id: "p115",
+    slug: "body-lotion-rich-vanilla-mystere",
+    name: "Body Lotion Rich Vanilla Mystère",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "body-lotion",
+    description: "Crema corporal hidratante importada, aroma Rich Vanilla Mystère. 236 ml.",
+    images: [
+      "/images/products/vs-rich-vanilla-mystere-lotion.jpg",
+      "/images/products/vs-rich-vanilla-mystere-lotion-notas.jpg",
+    ],
+    price: 57850,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { aroma: "Rich Vanilla Mystère", capacidad: "236 ml" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
