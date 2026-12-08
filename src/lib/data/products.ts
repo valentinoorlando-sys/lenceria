@@ -1639,6 +1639,21 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { tono: "Very Black", capacidad: "10 ml" }, stock: 1 }],
   },
+  {
+    id: "p112",
+    slug: "body-lotion-bare-vanilla",
+    name: "Body Lotion Bare Vanilla",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "body-lotion",
+    description: "Crema corporal hidratante importada, aroma Bare Vanilla. 236 ml.",
+    images: ["/images/products/vs-bare-vanilla-lotion.jpg"],
+    price: 57850,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { aroma: "Bare Vanilla", capacidad: "236 ml" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {

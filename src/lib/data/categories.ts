@@ -107,6 +107,7 @@ export const categories: Category[] = [
           "Velvet Petals Shimmer",
           "Pistachio Crème",
           "Vanilla Mousse",
+          "Bare Vanilla",
           "Bare Vanilla Shimmer",
           "Aqua Kiss Shimmer",
           "Midnight Bloom Shimmer",
