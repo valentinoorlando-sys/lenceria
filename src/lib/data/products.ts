@@ -1597,6 +1597,27 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 }],
   },
+  {
+    id: "p110",
+    slug: "bralette-cuello-alto-strass",
+    name: "Bralette Cuello Alto con Parche Strass",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "bralettes-tops",
+    description:
+      "Bralette importada de algodón, cuello alto y espalda tipo musculosa (racerback), negra con parche brillante tipo strass con el logo Victoria's Secret en la cintura.",
+    images: [
+      "/images/products/vs-bralette-cuello-alto-strass-modelo.jpg",
+      "/images/products/vs-bralette-cuello-alto-strass-flat.jpg",
+      "/images/products/vs-bralette-cuello-alto-strass-dorso.jpg",
+      "/images/products/vs-bralette-cuello-alto-strass-detalle.jpg",
+    ],
+    price: 196460,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
