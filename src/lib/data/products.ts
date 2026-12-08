@@ -1788,6 +1788,26 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "M", color: "Fucsia" }, stock: 1 }],
   },
+  {
+    id: "p120",
+    slug: "tanga-algodon-negra-logo",
+    name: "Tanga de Algodón Negra con Logo Brillante",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "less",
+    description:
+      "Tanga importada de algodón, negra con cintura doble y logo Victoria's Secret con brillo tipo strass.",
+    images: [
+      "/images/products/vs-tanga-algodon-negra-logo-frente.webp",
+      "/images/products/vs-tanga-algodon-negra-logo-dorso.webp",
+      "/images/products/vs-tanga-algodon-negra-logo-detalle.webp",
+    ],
+    price: 56420,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
