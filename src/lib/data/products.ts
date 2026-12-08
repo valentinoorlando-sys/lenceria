@@ -1538,6 +1538,26 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 }],
   },
+  {
+    id: "p107",
+    slug: "less-negra-logo-strass",
+    name: "Less Negra Logo Strass",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "less",
+    description:
+      "Bombacha tipo less importada, negra con cintura de strass brillante y el logo Victoria's Secret en relieve.",
+    images: [
+      "/images/products/vs-less-negra-strass-frente.jpg",
+      "/images/products/vs-less-negra-strass-dorso.jpg",
+      "/images/products/vs-less-negra-strass-detalle.jpg",
+    ],
+    price: 84860,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
