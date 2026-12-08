@@ -78,6 +78,7 @@ export const categories: Category[] = [
         values: [
           "Negro",
           "Rosa",
+          "Fucsia",
           "Blanco",
           "Gris",
           "Topo",
