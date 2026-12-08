@@ -1710,6 +1710,21 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { aroma: "Rich Vanilla Mystère", capacidad: "236 ml" }, stock: 1 }],
   },
+  {
+    id: "p116",
+    slug: "body-lotion-crimson-berry-kiss",
+    name: "Body Lotion Crimson Berry Kiss",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "body-lotion",
+    description: "Crema corporal hidratante importada, aroma Crimson Berry Kiss. 236 ml.",
+    images: ["/images/products/vs-crimson-berry-kiss-lotion.jpg"],
+    price: 57850,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { aroma: "Crimson Berry Kiss", capacidad: "236 ml" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
