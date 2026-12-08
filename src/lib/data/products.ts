@@ -1746,6 +1746,28 @@ export const products: Product[] = [
       { id: "v2", attributes: { talle: "M", color: "Rosa" }, stock: 1 },
     ],
   },
+  {
+    id: "p118",
+    slug: "pijama-corto-saten-rayas",
+    name: "Conjunto de Pijama Corto de Satén a Rayas",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "pijamas",
+    description:
+      "Conjunto de pijama corto importado de satén, a rayas rosa y crema con vivos en contraste y logo Victoria's Secret bordado en el cuello. Camisa con botones y short con cordón.",
+    images: [
+      "/images/products/vs-pijama-saten-rayas-frente.jpg",
+      "/images/products/vs-pijama-saten-rayas-dorso.jpg",
+      "/images/products/vs-pijama-saten-rayas-detalle.jpg",
+      "/images/products/vs-pijama-saten-rayas-modelo.jpg",
+      "/images/products/vs-pijama-saten-rayas-flat.jpg",
+    ],
+    price: 318000,
+    stock: 1,
+    tags: ["novedad", "destacado"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Rayas" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
