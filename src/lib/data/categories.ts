@@ -114,6 +114,7 @@ export const categories: Category[] = [
           "Midnight Bloom",
           "Pear Glacé",
           "Lavender & Vanilla",
+          "Crimson Berry Kiss",
         ],
       },
       { key: "capacidad", label: "Tamaño", values: ["236 ml", "250 ml", "368 g"] },

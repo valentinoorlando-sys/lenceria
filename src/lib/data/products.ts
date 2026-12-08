@@ -1654,6 +1654,25 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { aroma: "Bare Vanilla", capacidad: "236 ml" }, stock: 1 }],
   },
+  {
+    id: "p113",
+    slug: "body-splash-crimson-berry-kiss",
+    name: "Body Splash Crimson Berry Kiss",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "body-splash",
+    description:
+      "Fragancia importada con notas de fresa, gardenia y tonka spice, de larga duración. 250 ml.",
+    images: [
+      "/images/products/vs-crimson-berry-kiss-splash.jpg",
+      "/images/products/vs-crimson-berry-kiss-notas.jpg",
+    ],
+    price: 57850,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { aroma: "Crimson Berry Kiss", capacidad: "250 ml" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
