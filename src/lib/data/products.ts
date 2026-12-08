@@ -1765,7 +1765,7 @@ export const products: Product[] = [
       "/images/products/vs-pijama-saten-rayas-modelo.jpg",
       "/images/products/vs-pijama-saten-rayas-flat.jpg",
     ],
-    price: 318000,
+    price: 335000,
     stock: 1,
     tags: ["novedad", "destacado"],
     active: true,
