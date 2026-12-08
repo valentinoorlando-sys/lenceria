@@ -1558,6 +1558,25 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 }],
   },
+  {
+    id: "p108",
+    slug: "pijama-corto-algodon-rosa",
+    name: "Conjunto de Pijama Corto de Algodón",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "pijamas",
+    description:
+      "Conjunto de pijama corto importado, 100% algodón, rosa con logo VS en el remera y cintura con cordón en el short.",
+    images: [
+      "/images/products/vs-pijama-algodon-rosa-frente.jpg",
+      "/images/products/vs-pijama-algodon-rosa-dorso.jpg",
+    ],
+    price: 194560,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Rosa" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {

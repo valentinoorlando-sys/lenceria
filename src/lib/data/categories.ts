@@ -68,6 +68,7 @@ export const categories: Category[] = [
       { slug: "exfoliantes", name: "Exfoliantes" },
       { slug: "less", name: "Less" },
       { slug: "bralettes-tops", name: "Bralettes & Tops" },
+      { slug: "pijamas", name: "Pijamas" },
     ],
     attributes: [
       { key: "talle", label: "Talle", values: ["XS", "S", "M", "L", "XL", "85"] },
