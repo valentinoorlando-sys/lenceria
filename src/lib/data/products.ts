@@ -1518,6 +1518,26 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 }],
   },
+  {
+    id: "p106",
+    slug: "bralette-plunge-shine-negra",
+    name: "Bralette Plunge Shine Negra",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "bralettes-tops",
+    description:
+      "Bralette triangular importada, escote plunge, tela negra con brillo tipo strass en todo el frente y placa del logo VS en el centro. Breteles ajustables en la espalda.",
+    images: [
+      "/images/products/vs-bralette-shine-plunge-frente.webp",
+      "/images/products/vs-bralette-shine-plunge-modelo.webp",
+      "/images/products/vs-bralette-shine-plunge-dorso.jpg",
+    ],
+    price: 198860,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
