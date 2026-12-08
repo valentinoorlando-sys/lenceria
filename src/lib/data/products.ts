@@ -1673,6 +1673,25 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { aroma: "Crimson Berry Kiss", capacidad: "250 ml" }, stock: 1 }],
   },
+  {
+    id: "p114",
+    slug: "body-splash-rich-vanilla-mystere",
+    name: "Body Splash Rich Vanilla Mystère",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "body-splash",
+    description:
+      "Fragancia importada con notas de frambuesa, orquídea negra y vainilla, de larga duración. 250 ml.",
+    images: [
+      "/images/products/vs-rich-vanilla-mystere-splash.jpg",
+      "/images/products/vs-rich-vanilla-mystere-notas.jpg",
+    ],
+    price: 57850,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { aroma: "Rich Vanilla Mystère", capacidad: "250 ml" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
