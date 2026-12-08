@@ -195,6 +195,19 @@ export const categories: Category[] = [
       { key: "capacidad", label: "Presentación", values: ["10 g", "Barra"] },
     ],
   },
+  {
+    slug: "maquillaje",
+    name: "Maquillaje",
+    description: "Maquillaje importado y nacional.",
+    image: "maquillaje",
+    order: 7,
+    active: true,
+    subcategories: [{ slug: "ojos", name: "Ojos" }],
+    attributes: [
+      { key: "tono", label: "Tono", values: ["Very Black"] },
+      { key: "capacidad", label: "Presentación", values: ["10 ml"] },
+    ],
+  },
 ];
 
 export function getActiveCategories(): Category[] {

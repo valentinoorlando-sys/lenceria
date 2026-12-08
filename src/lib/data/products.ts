@@ -1618,6 +1618,27 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 }],
   },
+  {
+    id: "p111",
+    slug: "maybelline-colossal-bubble-very-black",
+    name: "Máscara de Pestañas Colossal Bubble",
+    brand: "Maybelline New York",
+    categorySlug: "maquillaje",
+    subcategorySlug: "ojos",
+    description:
+      "Máscara de pestañas con fórmula en burbuja que infla las pestañas, volumen construible, sin grumos y de larga duración (hasta 24 horas). Tono Very Black. 10 ml.",
+    images: [
+      "/images/products/maybelline-colossal-bubble-cerrado.jpg",
+      "/images/products/maybelline-colossal-bubble-abierto.jpg",
+      "/images/products/maybelline-colossal-bubble-antes-despues.jpg",
+      "/images/products/maybelline-colossal-bubble-beneficios.jpg",
+    ],
+    price: 42660,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { tono: "Very Black", capacidad: "10 ml" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
