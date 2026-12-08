@@ -1513,10 +1513,10 @@ export const products: Product[] = [
       "/images/products/vs-less-negra-logo-ancho-dorso.jpeg",
     ],
     price: 46800,
-    stock: 1,
+    stock: 0,
     tags: [],
     active: true,
-    variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 }],
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 0 }],
   },
   {
     id: "p106",
