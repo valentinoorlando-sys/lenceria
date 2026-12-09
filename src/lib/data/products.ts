@@ -1831,6 +1831,24 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 }],
   },
+  {
+    id: "p122",
+    slug: "less-bordo-logo-vs",
+    name: "Less Bordó Logo VS",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "less",
+    description: "Bombacha tipo less importada, bordó con logo Victoria's Secret repetido en la cintura.",
+    images: [
+      "/images/products/vs-less-bordo-logo-frente.jpg",
+      "/images/products/vs-less-bordo-logo-dorso.jpg",
+    ],
+    price: 45800,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Bordo" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
