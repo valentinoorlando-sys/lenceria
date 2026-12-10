@@ -1809,7 +1809,10 @@ export const products: Product[] = [
     stock: 1,
     tags: ["novedad"],
     active: true,
-    variants: [{ id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 }],
+    variants: [
+      { id: "v1", attributes: { talle: "M", color: "Negro" }, stock: 1 },
+      { id: "v2", attributes: { talle: "S", color: "Negro" }, stock: 1 },
+    ],
   },
   {
     id: "p121",
