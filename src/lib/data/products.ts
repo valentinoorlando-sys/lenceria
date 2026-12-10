@@ -1636,7 +1636,7 @@ export const products: Product[] = [
       "/images/products/maybelline-colossal-bubble-antes-despues.jpg",
       "/images/products/maybelline-colossal-bubble-beneficios.jpg",
     ],
-    price: 42660,
+    price: 45000,
     stock: 1,
     tags: ["novedad"],
     active: true,
