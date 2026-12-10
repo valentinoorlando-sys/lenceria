@@ -1849,6 +1849,26 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "M", color: "Bordo" }, stock: 1 }],
   },
+  {
+    id: "p123",
+    slug: "tanga-algodon-rayas-logo",
+    name: "Tanga de Algodón Rayas con Logo Brillante",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "less",
+    description:
+      "Tanga importada de algodón, a rayas rosa y blanco con cintura doble y logo Victoria's Secret con brillo tipo strass.",
+    images: [
+      "/images/products/vs-tanga-algodon-rayas-logo-frente.jpg",
+      "/images/products/vs-tanga-algodon-rayas-logo-dorso.jpg",
+      "/images/products/vs-tanga-algodon-rayas-logo-detalle.jpg",
+    ],
+    price: 56420,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Rayas" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
