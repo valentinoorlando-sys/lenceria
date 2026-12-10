@@ -1535,7 +1535,7 @@ export const products: Product[] = [
       "/images/products/vs-bralette-shine-plunge-modelo.webp",
       "/images/products/vs-bralette-shine-plunge-dorso.jpg",
     ],
-    price: 198860,
+    price: 220000,
     stock: 1,
     tags: ["novedad"],
     active: true,
