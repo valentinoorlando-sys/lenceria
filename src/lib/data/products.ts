@@ -1892,6 +1892,26 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "M", color: "Rosa" }, stock: 1 }],
   },
+  {
+    id: "p125",
+    slug: "less-algodon-leopardo",
+    name: "Less de Algodón Leopardo",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "less",
+    description:
+      "Bombacha tipo less importada de algodón, estampado animal print leopardo con vivos negros y logo Victoria's Secret en la cintura.",
+    images: [
+      "/images/products/vs-less-algodon-leopardo-frente.jpg",
+      "/images/products/vs-less-algodon-leopardo-dorso.jpg",
+      "/images/products/vs-less-algodon-leopardo-detalle.jpg",
+    ],
+    price: 45800,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Leopardo" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
