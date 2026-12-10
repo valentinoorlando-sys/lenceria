@@ -1912,6 +1912,25 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "M", color: "Leopardo" }, stock: 1 }],
   },
+  {
+    id: "p126",
+    slug: "less-algodon-bordo",
+    name: "Less de Algodón Bordó",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "less",
+    description:
+      "Bombacha tipo less importada de algodón, bordó con moño y logo Victoria's Secret en la cintura.",
+    images: [
+      "/images/products/vs-less-algodon-bordo-frente.jpg",
+      "/images/products/vs-less-algodon-bordo-dorso.jpg",
+    ],
+    price: 45800,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Bordo" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
