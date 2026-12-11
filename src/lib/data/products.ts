@@ -1951,6 +1951,26 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "L", color: "Beige" }, stock: 1 }],
   },
+  {
+    id: "p128",
+    slug: "less-shine-leopardo",
+    name: "Less Shine Leopardo",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "less",
+    description:
+      "Bombacha tipo less importada de satén, estampado animal print leopardo con cintura cubierta en brillo tipo strass y logo Victoria's Secret.",
+    images: [
+      "/images/products/vs-less-shine-leopardo-frente.jpg",
+      "/images/products/vs-less-shine-leopardo-dorso.jpg",
+      "/images/products/vs-less-shine-leopardo-flat.jpg",
+    ],
+    price: 84860,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Leopardo" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
