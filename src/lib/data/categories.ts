@@ -94,6 +94,7 @@ export const categories: Category[] = [
           "Leopardo",
           "Floral Bordo",
           "Corazones",
+          "Beige",
         ],
       },
       {
