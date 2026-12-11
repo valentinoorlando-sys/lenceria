@@ -1828,7 +1828,7 @@ export const products: Product[] = [
       "/images/products/vs-hilo-brillante-negro-dorso.jpg",
       "/images/products/vs-hilo-brillante-negro-flat.jpg",
     ],
-    price: 84860,
+    price: 94860,
     stock: 1,
     tags: ["novedad"],
     active: true,
