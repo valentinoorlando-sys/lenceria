@@ -1992,6 +1992,26 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "M", color: "Blanco" }, stock: 1 }],
   },
+  {
+    id: "p130",
+    slug: "less-logo-rayas-rosa",
+    name: "Less Logo Rayas Rosa",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "less",
+    description:
+      "Bombacha tipo less importada, a rayas rosa y blanco con logo Victoria's Secret estampado en la cintura elástica.",
+    images: [
+      "/images/products/vs-less-logo-rayas-rosa-frente.jpg",
+      "/images/products/vs-less-logo-rayas-rosa-dorso.jpg",
+      "/images/products/vs-less-logo-rayas-rosa-flat.jpg",
+    ],
+    price: 46800,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Rayas" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
