@@ -1971,6 +1971,27 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "M", color: "Leopardo" }, stock: 1 }],
   },
+  {
+    id: "p129",
+    slug: "tanga-algodon-blanco-parche",
+    name: "Tanga de Algodón Blanca con Parche Brillante",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "less",
+    description:
+      "Tanga importada de algodón, blanca con parche del logo Victoria's Secret con brillo tipo strass en la cintura.",
+    images: [
+      "/images/products/vs-tanga-algodon-blanco-parche-frente.jpg",
+      "/images/products/vs-tanga-algodon-blanco-parche-dorso.jpg",
+      "/images/products/vs-tanga-algodon-blanco-parche-flat.jpg",
+      "/images/products/vs-tanga-algodon-blanco-parche-detalle.jpg",
+    ],
+    price: 56420,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Blanco" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
