@@ -2012,6 +2012,25 @@ export const products: Product[] = [
     active: true,
     variants: [{ id: "v1", attributes: { talle: "M", color: "Rayas" }, stock: 1 }],
   },
+  {
+    id: "p131",
+    slug: "less-algodon-azul-marino",
+    name: "Less de Algodón Azul Marino",
+    brand: "Victoria's Secret",
+    categorySlug: "victorias-secret",
+    subcategorySlug: "less",
+    description:
+      "Bombacha tipo less importada de algodón, azul marino con logo Victoria's Secret en la cintura.",
+    images: [
+      "/images/products/vs-less-algodon-azul-marino-frente.jpg",
+      "/images/products/vs-less-algodon-azul-marino-dorso.jpg",
+    ],
+    price: 46800,
+    stock: 1,
+    tags: ["novedad"],
+    active: true,
+    variants: [{ id: "v1", attributes: { talle: "M", color: "Azul Marino" }, stock: 1 }],
+  },
 ];
 
 export function getActiveProducts(): Product[] {
