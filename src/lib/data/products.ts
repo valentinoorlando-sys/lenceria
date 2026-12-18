@@ -1385,10 +1385,10 @@ export const products: Product[] = [
       "Sérum con Widelash y ácido hialurónico, aporta longitud a pestañas y cejas.",
     images: ["/images/products/getthelook-lash-serum.jpeg"],
     price: 30290,
-    stock: 1,
+    stock: 0,
     tags: [],
     active: true,
-    variants: [{ id: "v1", attributes: {}, stock: 1 }],
+    variants: [{ id: "v1", attributes: {}, stock: 0 }],
   },
   {
     id: "p98",
